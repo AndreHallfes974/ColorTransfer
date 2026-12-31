@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-colortransfer-pro"
+description = "Vectorized GPU PyTorch CIE-LAB & OKLab color transfer nodes for ComfyUI with chroma-only lock, highlight protection, masks, and video temporal smoothing."
+version = "2.0.0"
+license = { file = "LICENSE" }
+dependencies = ["torch"]
+
+[project.urls]
+Repository = "https://github.com/AndreHallfes974/ColorTransfer"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "ComfyUI ColorTransfer Pro"
+Icon = ""
